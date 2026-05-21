@@ -1,2 +1,18 @@
-# ApexPlanet-Task3-Advanced-CRUD
-An advanced Smart Task Manager web application built using HTML, CSS, and JavaScript with features like CRUD operations, dark mode, search functionality, filters, local storage, due dates, and responsive design.
+# Smart Task Manager
+
+An advanced CRUD web application built using HTML, CSS, and JavaScript.
+
+## Features
+- Add, Edit, Delete Tasks
+- Dark Mode
+- Search Functionality
+- Task Filters
+- Priority Levels
+- Due Dates
+- Local Storage
+- Responsive Design
+
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
